@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    /* background-color: red; */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#main img {
+    height:710px ;
+    position: relative;
+    z-index: 99;
+/* width: 510px;
+object-fit: cover; */
+}
+
+
+
+#scroll{
+    position: absolute;
+    top: 20%;
+    width: 100%;
+    height: 90px;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    
+}
+#scroll::-webkit-scrollbar{
+    display: none;
+}
+#scroll h1{
+    display: inline-block;
+    font-size:100px ;
+    font-family: monument;
+    /* text-transform: uppercase; */
+    margin-right: 30px;
+    letter-spacing: 4px;
+    animation-name: scroll;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+
+}
+#scroll2{
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    height: 98px;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    z-index: 100;
+
+}
+#scroll2::-webkit-scrollbar{
+    display: none;
+}
+#scroll2 h1{
+    display: inline-block;
+    font-size:100px ;
+    font-family: monument;
+    /* text-transform: uppercase; */
+    margin-right: 30px;
+    letter-spacing: 4px;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #000;
+    color: transparent;
+    animation-name: scroll;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+#scroll3{
+    position: absolute;
+    top: 60%;
+    width: 100%;
+    height: 98px;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+#scroll3::-webkit-scrollbar{
+    display: none;
+}
+#scroll3 h1{
+    display: inline-block;
+    font-size:100px ;
+    font-family: monument;
+    /* text-transform: uppercase; */
+    margin-right: 30px;
+    letter-spacing: 4px;
+    animation-name: scroll;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: reverse;
+}
+#text{
+    font-size: 30px;
+    position: absolute;
+    font-family: monument;
+    width: 60%;
+    /* background-color: red; */
+    z-index: 999;
+    text-align: center;
+    top: 3%;
+text-transform: uppercase;
+}
+@keyframes scroll {
+   from{transform: translatex(calc(-100% - 32px));
+
+   } 
+   to{
+
+transform: translatex(0);
+   }
+}
+
+    
